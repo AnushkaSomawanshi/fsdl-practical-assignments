@@ -1,324 +1,256 @@
-# FSDL Practical Assignments Repository
+﻿# Full Stack Development Laboratory (FSDL) Practical Assignments
 
-## Student Information
-
-**Student Name**: [Your Name]  
-**Roll Number**: [Your Roll Number]  
-**Class**: [Your Class]  
-**Division**: [Your Division]  
-**Subject**: Full Stack Development Lab (FSDL)  
-
----
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github)](https://github.com/AnushkaSomawanshi/fsdl-practical-assignments)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live%20Website-2ea44f?style=for-the-badge&logo=githubpages)](https://anushkasomawanshi.github.io/fsdl-practical-assignments/)
+[![Made with HTML5](https://img.shields.io/badge/HTML5-Projects-E34F26?style=for-the-badge&logo=html5&logoColor=white)](#technologies-used)
+[![Made with JavaScript](https://img.shields.io/badge/JavaScript-Interactive-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](#technologies-used)
 
 ## Repository Description
 
-This repository contains comprehensive practical assignments for the Full Stack Development Lab course. It includes 29 assignments covering frontend development (HTML, CSS, JavaScript) and full-stack applications (Node.js, Express.js, MongoDB).
+This repository contains the practical assignments completed as part of the **Full Stack Development Laboratory (FSDL)** course. It is organized assignment-wise and includes source code, documentation, and supporting files for frontend and full-stack development practicals.
 
-All assignments are original college practicals designed to build progressively from beginner to advanced levels, teaching fundamental web development concepts, modern JavaScript practices, and backend development with databases.
+The repository also includes a fully responsive personal portfolio website inside the `docs` folder. The portfolio is deployed publicly using **GitHub Pages**.
 
----
+## Student Information
 
-## Repository Structure
+| Field | Details |
+| --- | --- |
+| Student Name | Anushka Somawanshi |
+| Roll Number | 123B1B039 |
+| Class | Final Year Computer Engineering |
+| Division | A |
+| Subject | Full Stack Development Laboratory (FSDL) |
+| GitHub Username | [AnushkaSomawanshi](https://github.com/AnushkaSomawanshi) |
 
-```
-fsdl-practical-assignments/
-├── Assignment-01/ through Assignment-30/
-│   ├── source-code/
-│   │   ├── index.html
-│   │   ├── style.css
-│   │   ├── script.js
-│   │   └── [other files]
-│   ├── output-screenshots/
-│   │   └── README.md
-│   └── README.md
-│
-├── docs/
-│   └── assets/
-│
-├── README.md (this file)
-└── PROOF.md
+## Repository Information
 
-Note: Assignment-23 (Personal Portfolio) is excluded from this set.
-```
-
----
-
-## Assignments Included
-
-### Frontend Interactive Applications (Assignments 1-22, 24-28)
-
-| # | Assignment | Type | Technologies |
-|---|-----------|------|--------------|
-| 1 | Digital Glossary | Search & Filter | HTML, CSS, JavaScript |
-| 2 | Skill Bar Component | UI Component | HTML, CSS, JavaScript |
-| 3 | Pricing Toggle | Interactive Toggle | HTML, CSS, JavaScript |
-| 4 | Profile Previewer | Real-Time Form | HTML, CSS, JavaScript |
-| 5 | Theme Switcher | Dark Mode | HTML, CSS, JavaScript, localStorage |
-| 6 | Product Gallery | Shopping UI | HTML, CSS, JavaScript |
-| 7 | Responsive Navbar | Navigation | HTML, CSS, JavaScript |
-| 8 | Photo Gallery | Image Display | HTML, CSS, JavaScript |
-| 9 | Drag and Drop List | Interactivity | HTML, CSS, JavaScript (Drag API) |
-| 10 | FAQ Accordion | Collapsible | HTML, CSS, JavaScript |
-| 11 | Shopping Cart | E-Commerce | HTML, CSS, JavaScript |
-| 12 | Basic Calculator | Utility | HTML, CSS, JavaScript |
-| 13 | To-Do List | Task Management | HTML, CSS, JavaScript |
-| 14 | String Operations | Text Tools | HTML, CSS, JavaScript |
-| 15 | Stopwatch | Timer | HTML, CSS, JavaScript |
-| 16 | Quiz Application | Education | HTML, CSS, JavaScript |
-| 17 | Product Filtering | E-Commerce | HTML, CSS, JavaScript |
-| 18 | Notes App | Note Taking | HTML, CSS, JavaScript |
-| 19 | Resume Webpage | Static Page | HTML, CSS |
-| 20 | Registration Form | Form | HTML, CSS |
-| 21 | Weekly Timetable | Schedule | HTML, CSS |
-| 22 | Blog Layout | Static Page | HTML, CSS |
-| 24 | Filterable Image Gallery | Gallery Filter | HTML, CSS, JavaScript |
-| 25 | Bar Chart | Visualization | HTML, CSS, JavaScript, Chart.js |
-| 26 | Pie Chart | Visualization | HTML, CSS, JavaScript, Chart.js |
-| 27 | Weather Dashboard | Dashboard | HTML, CSS, JavaScript, Chart.js |
-| 28 | Student Performance | Analytics | HTML, CSS, JavaScript, Chart.js |
-
-### Full-Stack Backend Applications (Assignments 29-30)
-
-| # | Assignment | Type | Technologies |
-|---|-----------|------|--------------|
-| 29 | Student Record System | CRUD Backend | Node.js, Express.js, MongoDB |
-| 30 | Event Registration | CRUD Backend | Node.js, Express.js, MongoDB |
-
----
+| Field | Details |
+| --- | --- |
+| Repository Name | `fsdl-practical-assignments` |
+| Repository Link | [github.com/AnushkaSomawanshi/fsdl-practical-assignments](https://github.com/AnushkaSomawanshi/fsdl-practical-assignments) |
+| Hosted Website Link | [anushkasomawanshi.github.io/fsdl-practical-assignments](https://anushkasomawanshi.github.io/fsdl-practical-assignments/) |
+| Deployment Platform | GitHub Pages |
+| Version Control | Git and GitHub |
+| Repository Visibility | Public |
 
 ## Technologies Used
 
-### Frontend
-- **HTML5**: Semantic markup and accessibility
-- **CSS3**: Responsive design, Flexbox, Grid, animations
-- **JavaScript (ES6+)**: DOM manipulation, event handling, async operations
-- **Chart.js**: Data visualization library
+| Category | Technologies |
+| --- | --- |
+| Markup | HTML5, Markdown |
+| Styling | CSS3 |
+| Programming | JavaScript |
+| Version Control | Git |
+| Hosting and Collaboration | GitHub, GitHub Pages |
+| Development Environment | VS Code |
 
-### Backend
-- **Node.js**: JavaScript runtime environment
-- **Express.js**: Web framework for REST APIs
-- **MongoDB**: NoSQL database
-- **Mongoose**: MongoDB object modeling (optional)
+## Repository Structure
 
-### Tools & APIs
-- **Web Storage API**: localStorage for persistence
-- **Fetch API**: AJAX requests
-- **HTML5 Drag and Drop API**: Interactive features
-- **CSS Media Queries**: Responsive design
+```text
+fsdl-practical-assignments/
+|-- Assignment-01/
+|   |-- source-code/
+|   |-- output-screenshots/
+|   `-- README.md
+|-- Assignment-02/
+|   |-- source-code/
+|   |-- output-screenshots/
+|   `-- README.md
+|-- Assignment-03/
+|   `-- ...
+|-- Assignment-04/
+|   `-- ...
+|-- Assignment-05/
+|   `-- ...
+|-- Assignment-06/
+|   `-- ...
+|-- Assignment-07/
+|   `-- ...
+|-- Assignment-08/
+|   `-- ...
+|-- Assignment-09/
+|   `-- ...
+|-- Assignment-10/
+|   `-- ...
+|-- Assignment-11/
+|   `-- ...
+|-- Assignment-12/
+|   `-- ...
+|-- Assignment-13/
+|   `-- ...
+|-- Assignment-14/
+|   `-- ...
+|-- Assignment-15/
+|   `-- ...
+|-- Assignment-16/
+|   `-- ...
+|-- Assignment-17/
+|   `-- ...
+|-- Assignment-18/
+|   `-- ...
+|-- Assignment-19/
+|   `-- ...
+|-- Assignment-20/
+|   `-- ...
+|-- Assignment-21/
+|   `-- ...
+|-- Assignment-22/
+|   `-- ...
+|-- Assignment-24/
+|   `-- ...
+|-- Assignment-25/
+|   `-- ...
+|-- Assignment-26/
+|   `-- ...
+|-- Assignment-27/
+|   `-- ...
+|-- Assignment-28/
+|   `-- ...
+|-- Assignment-29/
+|   `-- ...
+|-- Assignment-30/
+|   `-- ...
+|-- docs/
+|   |-- assets/
+|   |-- index.html
+|   |-- style.css
+|   `-- script.js
+|-- chart.js
+|-- COMPLETION_SUMMARY.md
+|-- PROOF.md
+`-- README.md
+```
 
----
+## Assignments Included
 
-## Getting Started
+| Assignment Number | Title | Technology Used | Status |
+| --- | --- | --- | --- |
+| Assignment-01 | Digital Glossary | HTML5, CSS3, JavaScript | Completed |
+| Assignment-02 | Skill Bar Component | HTML5, CSS3, JavaScript | Completed |
+| Assignment-03 | Pricing Toggle | HTML5, CSS3, JavaScript | Completed |
+| Assignment-04 | Profile Previewer | HTML5, CSS3, JavaScript | Completed |
+| Assignment-05 | Theme Switcher | HTML5, CSS3, JavaScript, localStorage | Completed |
+| Assignment-06 | Product Gallery | HTML5, CSS3, JavaScript | Completed |
+| Assignment-07 | Responsive Navbar | HTML5, CSS3, JavaScript | Completed |
+| Assignment-08 | Photo Gallery | HTML5, CSS3, JavaScript | Completed |
+| Assignment-09 | Drag and Drop List | HTML5, CSS3, JavaScript, Drag and Drop API | Completed |
+| Assignment-10 | FAQ Accordion | HTML5, CSS3, JavaScript | Completed |
+| Assignment-11 | Shopping Cart | HTML5, CSS3, JavaScript | Completed |
+| Assignment-12 | Basic Calculator | HTML5, CSS3, JavaScript | Completed |
+| Assignment-13 | To-Do List | HTML5, CSS3, JavaScript | Completed |
+| Assignment-14 | String Operations | HTML5, CSS3, JavaScript | Completed |
+| Assignment-15 | Stopwatch | HTML5, CSS3, JavaScript | Completed |
+| Assignment-16 | Quiz Application | HTML5, CSS3, JavaScript | Completed |
+| Assignment-17 | Product Filtering | HTML5, CSS3, JavaScript | Completed |
+| Assignment-18 | Notes App | HTML5, CSS3, JavaScript | Completed |
+| Assignment-19 | Resume Webpage | HTML5, CSS3 | Completed |
+| Assignment-20 | Registration Form | HTML5, CSS3 | Completed |
+| Assignment-21 | Weekly Timetable | HTML5, CSS3 | Completed |
+| Assignment-22 | Blog Layout | HTML5, CSS3 | Completed |
+| Assignment-24 | Filterable Image Gallery | HTML5, CSS3, JavaScript | Completed |
+| Assignment-25 | Bar Chart | HTML5, CSS3, JavaScript, Chart.js | Completed |
+| Assignment-26 | Pie Chart | HTML5, CSS3, JavaScript, Chart.js | Completed |
+| Assignment-27 | Weather Dashboard | HTML5, CSS3, JavaScript, Chart.js | Completed |
+| Assignment-28 | Student Performance | HTML5, CSS3, JavaScript, Chart.js | Completed |
+| Assignment-29 | Student Record System | HTML5, CSS3, JavaScript, Node.js, Express.js, MongoDB | Completed |
+| Assignment-30 | Event Registration | HTML5, CSS3, JavaScript, Node.js, Express.js, MongoDB | Completed |
 
-### Prerequisites
-- Modern web browser (Chrome, Firefox, Safari, Edge)
-- Node.js (for backend assignments 29-30)
-- MongoDB (for backend assignments 29-30)
-- Code editor (VS Code recommended)
-- Git (for version control)
+## Portfolio Website
 
-### Running Frontend Assignments (1-28)
-1. Navigate to `Assignment-XX/source-code/`
-2. Open `index.html` in a web browser
-3. Interact with the application
+This repository includes a fully responsive personal portfolio website developed using **HTML5, CSS3, and JavaScript**. The website is stored in the `docs` folder and is hosted through **GitHub Pages**.
 
-### Running Backend Assignments (29-30)
-1. Navigate to `Assignment-XX/source-code/`
-2. Install dependencies: `npm install`
-3. Start MongoDB service
-4. Run server: `npm start` or `node server.js`
-5. Open `http://localhost:3000` in browser
+Live Website: [https://anushkasomawanshi.github.io/fsdl-practical-assignments/](https://anushkasomawanshi.github.io/fsdl-practical-assignments/)
 
----
+## Features
 
-## Assignment Progression
+- Assignment-wise repository organization
+- Git-based version control
+- Professional root documentation
+- Assignment-level documentation
+- Personal portfolio website
+- Responsive web design
+- GitHub Pages deployment
+- Clean and consistent folder structure
+- Public GitHub repository for academic submission
 
-**Difficulty Levels**:
-- **Beginner**: Assignments 1, 2, 3, 12, 14, 19, 20, 21, 22
-- **Beginner-Intermediate**: Assignments 4, 5, 13, 24
-- **Intermediate**: Assignments 6, 7, 8, 9, 10, 11, 15, 16, 17, 18, 25, 26
-- **Intermediate-Advanced**: Assignments 27, 28
-- **Advanced**: Assignments 29, 30
+## How to Run Locally
 
-**Learning Path**:
-1. Start with basic HTML/CSS/JS assignments (1-5)
-2. Progress to interactive components (6-18)
-3. Build complex UI applications (19-28)
-4. Complete full-stack backend projects (29-30)
+1. Clone the repository:
 
----
+   ```bash
+   git clone https://github.com/AnushkaSomawanshi/fsdl-practical-assignments.git
+   ```
 
-## Learning Outcomes
+2. Open the project folder:
 
-After completing this assignment series, you will understand:
+   ```bash
+   cd fsdl-practical-assignments
+   ```
 
-### Frontend Development
-- Semantic HTML5 structure and accessibility
-- Advanced CSS layout (Flexbox, Grid)
-- Responsive design principles
-- Vanilla JavaScript (no frameworks)
-- DOM manipulation and event handling
-- Data visualization with Chart.js
-- Local storage and data persistence
-- User interface design patterns
+3. Open any assignment:
 
-### Full-Stack Development
-- Node.js and Express.js basics
-- RESTful API design
-- MongoDB database operations
-- Server-side form handling
-- Client-server communication
-- CRUD operations
-- Error handling and validation
+   ```text
+   Assignment-XX/source-code/index.html
+   ```
 
-### Best Practices
-- Code organization and structure
-- Semantic version control (Git)
-- Professional documentation
-- Testing and debugging
-- Performance optimization
-- Security considerations
+4. Open the portfolio website locally:
 
----
+   ```text
+   docs/index.html
+   ```
 
-## File Organization
+5. For backend assignments, install dependencies inside the respective assignment folder if a `package.json` file is present:
 
-Each assignment folder contains:
-- `source-code/`: All working code files
-- `output-screenshots/`: Placeholder for screenshot evidence
-- `README.md`: Assignment-specific documentation
-
----
-
-## Code Quality
-
-All assignments follow professional coding standards:
-- Consistent indentation and formatting
-- Meaningful variable and function names
-- Clear comments where necessary
-- Semantic HTML structure
-- Responsive CSS design
-- Clean JavaScript code
-- Error handling
-
----
-
-## Important Notes
-
-- **Q-23 (Personal Portfolio)** is excluded from this repository as it will be created separately as a complete personal portfolio website
-- All assignments are **original college practicals** - no external code copied
-- Assignments maintain their **original objectives** - no redesigns
-- No frameworks (React, Vue, Angular) used - vanilla JavaScript only
-- Responsive design implemented where appropriate
-
----
-
-## Repository Link
-
-[GitHub Repository URL]
-
----
-
-## Hosted Website Link
-
-[GitHub Pages URL - if applicable]
-
----
+   ```bash
+   npm install
+   npm start
+   ```
 
 ## Git Commands Used
 
 ```bash
-# Initial setup
-git init
+git clone https://github.com/AnushkaSomawanshi/fsdl-practical-assignments.git
+git status
 git add .
-git commit -m "Initial commit: FSDL assignments organized"
-
-# Regular commits
-git add Assignment-XX/
-git commit -m "Add Assignment-XX: [Title]"
-
-# Push to remote
-git remote add origin [repository-url]
-git push -u origin main
+git commit -m "Add FSDL practical assignments"
+git push origin main
 ```
 
----
+## Learning Outcomes
+
+Through this repository, the following practical learning outcomes were achieved:
+
+- Understanding the role of Git in version control and project history management
+- Organizing academic practical assignments in a clean repository structure
+- Creating and maintaining professional project documentation using Markdown
+- Using GitHub for remote repository hosting and collaboration
+- Deploying a static portfolio website using GitHub Pages
+- Building responsive web pages with HTML5, CSS3, and JavaScript
+- Developing interactive frontend components using browser APIs
+- Understanding the basics of full-stack application structure
+- Preparing a public repository suitable for academic review and presentation
 
 ## Future Improvements
 
-- [ ] Add output screenshots for all assignments
-- [ ] Implement unit tests for JavaScript functions
-- [ ] Add browser compatibility testing
-- [ ] Create deployment guides for backend projects
-- [ ] Add performance optimization documentation
-- [ ] Include accessibility audit results
-- [ ] Create video tutorials for complex assignments
-- [ ] Build portfolio showcase website
-- [ ] Add project deployment to cloud services
-- [ ] Implement CI/CD pipeline
-
----
-
-## Assignment Checklist
-
-- [x] Assignment-01: Digital Glossary
-- [x] Assignment-02: Skill Bar Component
-- [x] Assignment-03: Pricing Toggle
-- [x] Assignment-04: Profile Previewer
-- [x] Assignment-05: Theme Switcher
-- [x] Assignment-06: Product Gallery
-- [x] Assignment-07: Responsive Navbar
-- [x] Assignment-08: Photo Gallery
-- [x] Assignment-09: Drag and Drop List
-- [x] Assignment-10: FAQ Accordion
-- [x] Assignment-11: Shopping Cart
-- [x] Assignment-12: Basic Calculator
-- [x] Assignment-13: To-Do List
-- [x] Assignment-14: String Operations
-- [x] Assignment-15: Stopwatch
-- [x] Assignment-16: Quiz Application
-- [x] Assignment-17: Product Filtering
-- [x] Assignment-18: Notes App
-- [x] Assignment-19: Resume Webpage
-- [x] Assignment-20: Registration Form
-- [x] Assignment-21: Weekly Timetable
-- [x] Assignment-22: Blog Layout
-- [x] Assignment-24: Filterable Image Gallery
-- [x] Assignment-25: Bar Chart
-- [x] Assignment-26: Pie Chart
-- [x] Assignment-27: Weather Dashboard
-- [x] Assignment-28: Student Performance
-- [x] Assignment-29: Student Record System
-- [x] Assignment-30: Event Registration
-
----
-
-## Support and Questions
-
-For questions or clarifications about specific assignments:
-1. Check the individual assignment README.md
-2. Review the source code comments
-3. Refer to the assignment output screenshots
-4. Check browser console for error messages
-
----
+- Add additional output screenshots for every assignment
+- Add live preview links for selected assignments
+- Improve assignment-level documentation with detailed observations
+- Add accessibility checks for the portfolio website
+- Add deployment notes for backend assignments
+- Add automated formatting or linting checks
 
 ## License
 
-These assignments are part of the Full Stack Development Lab course curriculum.  
-[License Type - e.g., MIT, GPL, etc.]
+This repository is created for educational and academic purposes as part of the Full Stack Development Laboratory coursework.
+
+## Acknowledgement
+
+This repository was developed as part of the **Full Stack Development Laboratory (FSDL)** coursework for **Final Year Computer Engineering**. It demonstrates practical understanding of frontend development, full-stack development concepts, version control, GitHub repository management, and GitHub Pages deployment.
 
 ---
 
-## Acknowledgments
+**Repository Status:** Completed  
+**GitHub Pages Status:** Deployed  
+**Maintained By:** Anushka Somawanshi
 
-This repository contains practical assignments designed by the FSDL course instructors to teach comprehensive web development skills from frontend to backend development.
 
----
-
-**Last Updated**: [Current Date]  
-**Repository Status**: ✅ Complete with all 29 assignments
-
----
-
-*This README provides complete documentation of the FSDL practical assignments repository. Each assignment includes its own detailed README with specific learning outcomes and instructions.*
