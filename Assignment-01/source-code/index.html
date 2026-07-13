@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HTML Tag Glossary</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="box">
+    <h1>HTML Tag Glossary</h1>
+    <p class="desc">A quick reference for common HTML formatting tags. Use the search box to find any tag.</p>
+
+    <div class="search-area">
+      <label for="searchInput">Search:</label>
+      <input type="text" id="searchInput" placeholder="Type tag name or keyword..." oninput="filterTable()" />
+    </div>
+
+    <table id="glossaryTable">
+      <thead>
+        <tr>
+          <th>Sr. No.</th>
+          <th>Tag</th>
+          <th>Description</th>
+          <th>Example</th>
+        </tr>
+      </thead>
+      <tbody id="tableBody">
+        <!-- rows inserted by script.js -->
+      </tbody>
+    </table>
+
+    <p id="noResult" class="no-result hidden">No matching tags found.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

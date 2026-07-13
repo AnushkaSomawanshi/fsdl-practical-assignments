@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" id="htmlRoot">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Theme Switcher</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="box">
+    <h1>Theme Switcher</h1>
+    <p class="desc">Click the toggle to switch between Light and Dark mode. Your preference is saved in the browser.</p>
+
+    <div class="toggle-row">
+      <span>Light</span>
+      <div class="switch" onclick="toggleTheme()">
+        <div class="knob" id="knob"></div>
+      </div>
+      <span>Dark</span>
+    </div>
+
+    <p class="theme-status">Current Theme: <strong id="themeStatus">Light Mode</strong></p>
+
+    <div class="cards-grid">
+      <div class="card">
+        <h3>Fast Performance</h3>
+        <p>Optimized for speed and smooth interactions across all devices.</p>
+      </div>
+      <div class="card">
+        <h3>Secure by Default</h3>
+        <p>Your data is protected with the latest security standards.</p>
+      </div>
+      <div class="card">
+        <h3>Easy to Use</h3>
+        <p>Beginner-friendly interface designed for all users.</p>
+      </div>
+      <div class="card">
+        <h3>Smart Features</h3>
+        <p>Intelligent tools that adapt to different workflows.</p>
+      </div>
+    </div>
+
+    <p class="note">Note: Theme preference is saved using <code>localStorage</code>, so it persists even after page reload.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pricing Plans</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="box">
+    <h1>Pricing Plans</h1>
+    <p class="desc">Toggle between Monthly and Yearly billing to see updated prices.</p>
+
+    <div class="toggle-row">
+      <span id="monthLabel" class="plan-label active">Monthly</span>
+      <div class="switch" onclick="togglePlan()">
+        <div class="switch-knob" id="knob"></div>
+      </div>
+      <span id="yearLabel" class="plan-label">Yearly</span>
+      <span class="save-tag" id="saveBadge" style="display:none;">Save 20%</span>
+    </div>
+
+    <div class="cards-row">
+
+      <div class="plan-card">
+        <h2 class="plan-name">Starter</h2>
+        <div class="plan-price">
+          <span class="currency">Rs.</span>
+          <span class="amount" id="starterPrice">299</span>
+          <span class="period" id="starterPeriod">/mo</span>
+        </div>
+        <ul class="features">
+          <li>5 Projects</li>
+          <li>2 GB Storage</li>
+          <li>Email Support</li>
+          <li>No Analytics</li>
+        </ul>
+        <button class="plan-btn">Get Started</button>
+      </div>
+
+      <div class="plan-card featured">
+        <div class="popular-tag">Most Popular</div>
+        <h2 class="plan-name">Pro</h2>
+        <div class="plan-price">
+          <span class="currency">Rs.</span>
+          <span class="amount" id="proPrice">699</span>
+          <span class="period" id="proPeriod">/mo</span>
+        </div>
+        <ul class="features">
+          <li>Unlimited Projects</li>
+          <li>20 GB Storage</li>
+          <li>Priority Support</li>
+          <li>Analytics Included</li>
+        </ul>
+        <button class="plan-btn">Get Pro</button>
+      </div>
+
+      <div class="plan-card">
+        <h2 class="plan-name">Enterprise</h2>
+        <div class="plan-price">
+          <span class="currency">Rs.</span>
+          <span class="amount" id="enterprisePrice">1499</span>
+          <span class="period" id="enterprisePeriod">/mo</span>
+        </div>
+        <ul class="features">
+          <li>Unlimited Projects</li>
+          <li>100 GB Storage</li>
+          <li>24/7 Support</li>
+          <li>Advanced Analytics</li>
+        </ul>
+        <button class="plan-btn">Contact Us</button>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

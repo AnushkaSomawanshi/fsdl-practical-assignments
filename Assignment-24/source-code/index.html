@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Filterable Image Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="box">
+    <h1>Image Gallery</h1>
+    <div class="filter-btns">
+      <button onclick="filterImg('all')">Show All</button>
+      <button onclick="filterImg('nature')">Nature</button>
+      <button onclick="filterImg('cars')">Cars</button>
+      <button onclick="filterImg('tech')">Tech</button>
+    </div>
+
+    <div class="gallery" id="gallery">
+      <div class="item nature">Nature 1</div>
+      <div class="item cars">Car 1</div>
+      <div class="item tech">Tech 1</div>
+      <div class="item nature">Nature 2</div>
+      <div class="item cars">Car 2</div>
+      <div class="item tech">Tech 2</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Anushka Somawanshi, a Final Year Computer Engineering student at PCCOE, Pune.">
+  <meta name="author" content="Anushka Somawanshi">
+  <title>Anushka Somawanshi | Full Stack Developer</title>
+  <link rel="icon" href="assets/profile.jpeg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Go to Anushka Somawanshi's homepage">Anushka Somawanshi<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#assignments">Assignments</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Student portfolio / 123B1B039</p>
+          <h1>Hi, I am<br><span>Anushka Somawanshi</span>.</h1>
+          <p class="role">I am a <span id="typing-text" aria-live="polite">Full Stack Developer</span><span class="cursor" aria-hidden="true">_</span></p>
+          <p class="intro">A Final Year Computer Engineering student at Pimpri Chinchwad College of Engineering (PCCOE), Pune, building practical AI, machine learning, and full-stack systems.</p>
+          <div class="hero-actions">
+            <button class="button button-primary" type="button" disabled aria-disabled="true">Download Resume <span aria-hidden="true">&rarr;</span></button>
+            <a class="button button-secondary" href="#contact">Get in Touch</a>
+          </div>
+          <dl class="hero-meta">
+            <div><dt>Class</dt><dd>Final Year Computer Engineering</dd></div>
+            <div><dt>Division</dt><dd>A</dd></div>
+            <div><dt>Based in</dt><dd>Pune, Maharashtra</dd></div>
+          </dl>
+        </div>
+        <div class="profile-stage reveal">
+          <div class="profile-card">
+            <div class="profile-art">
+              <img class="profile-photo" src="assets/profile.jpeg" alt="Anushka Somawanshi">
+              <span class="profile-label">PROFILE / 01</span>
+            </div>
+          </div>
+          <p class="availability"><span></span> Available for opportunities</p>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to About section">Scroll to explore <span aria-hidden="true">&darr;</span></a>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container split-layout">
+        <div class="section-heading reveal"><p class="eyebrow">01 / About me</p><h2>Learning by building things that work.</h2></div>
+        <div class="body-copy reveal">
+          <p>I am Anushka Somawanshi, a Final Year Computer Engineering student at Pimpri Chinchwad College of Engineering (PCCOE), Pune. My work spans Machine Learning, Deep Learning, Generative AI, Agentic AI, RAG, and full-stack development.</p>
+          <p>I build data-driven systems for healthcare, nutrition, and automation, with experience in research, practical AI applications, and industry-sponsored system design.</p>
+          <a class="text-link" href="#contact">Let's work together <span aria-hidden="true">&rarr;</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section surface" id="education">
+      <div class="container"><div class="section-heading reveal"><p class="eyebrow">02 / Education</p><h2>Academic foundation.</h2></div>
+        <article class="education-item reveal"><div class="education-year">2023 - 2027</div><div><h3>Final Year Computer Engineering</h3><p>Pimpri Chinchwad College of Engineering (PCCOE), Pune</p></div><p class="education-note">Generative AI, Agentic AI, RAG</p></article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container"><div class="section-heading reveal"><p class="eyebrow">03 / Skills</p><h2>Tools I use to make ideas tangible.</h2></div>
+        <div class="skills-grid">
+          <article class="skill-card reveal"><p class="skill-index">01</p><h3>Proficient</h3><p>Python, Machine Learning, Deep Learning, TensorFlow, PyTorch, Keras, Scikit-Learn, OpenCV, NLP, Flask, LangChain.</p></article>
+          <article class="skill-card reveal"><p class="skill-index">02</p><h3>Proficient</h3><p>LangGraph, Phidata, Generative AI, Agentic AI, RAG, MongoDB, Git, GitHub, DSA, Jupyter Notebook.</p></article>
+          <article class="skill-card reveal"><p class="skill-index">03</p><h3>Exposure</h3><p>C, C++, Java, JavaScript, React JS, Node JS, Docker, CI/CD, Cloud Deployment.</p></article>
+          <article class="skill-card reveal"><p class="skill-index">04</p><h3>Exposure</h3><p>DBMS, SQL, Computer Networks, Operating Systems, OOPs, Postman.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section surface" id="assignments">
+      <div class="container"><div class="section-heading section-heading-wide reveal"><div><p class="eyebrow">04 / FSDL assignments</p><h2>Thirty practical steps forward.</h2></div><p>Selected work from the Full Stack Development Lab, spanning foundational UI components through data-driven applications.</p></div>
+        <div class="assignment-grid" id="assignment-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container"><div class="section-heading reveal"><p class="eyebrow">05 / Projects</p><h2>More work, on the way.</h2></div>
+        <div class="projects-layout">
+          <article class="featured-project reveal"><p class="project-type">Research &amp; project</p><h3>Kidney Disease Prediction System</h3><p>Developed a hybrid predictive model combining Neural Networks and Random Forest Classifiers on real-world clinical datasets to predict chronic kidney disease. Authored and presented a research manuscript accepted at ICCUBEA 2025, demonstrating statistically significant predictive accuracy improvements over baselines.</p><div class="project-tags"><span>Neural Networks</span><span>Random Forest</span><span>Python</span></div><p class="project-type">Conference: ICCUBEA 2025</p></article>
+          <article class="project-aside reveal"><p>02</p><h3>Diet WebApp: Personalized Nutrition Tracker</h3><p>Built an AI-powered web application delivering personalized nutrition tracking and data-driven dietary recommendations tailored to individual health profiles.</p><p>Awarded Best Research Paper (1st Place) at Tech Summit 2025, PCCOE, recognized for innovation in health-tech and applied AI.</p><div class="project-tags"><span>AI/ML</span><span>Recommendation Engine</span><span>Web</span></div></article>
+          <article class="project-aside reveal"><p>03</p><h3>Hospital Management System</h3><p>Architected and implemented a comprehensive digital healthcare platform to streamline patient records, scheduling, and administrative workflows.</p><p>Executed as an industry-sponsored project, delivering against specific technical requirements and operational standards for clinical environments.</p><div class="project-tags"><span>Full-Stack</span><span>Healthcare</span><span>System Design</span></div></article>
+          <article class="project-aside reveal"><p>04</p><h3>Voice-Activated AI Assistant</h3><p>Integrated OpenAI APIs, Whisper, and speech recognition libraries to enable real-time voice-to-action execution for task automation.</p><p>Delivered features including automated weather updates, intelligent note-taking, and context-aware reminders through natural speech commands.</p><div class="project-tags"><span>OpenAI API</span><span>Whisper</span><span>Speech Recognition</span><span>NLP</span></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section surface" id="achievements">
+      <div class="container"><div class="section-heading reveal"><p class="eyebrow">06 / Achievements</p><h2>Milestones worth noting.</h2></div>
+        <div class="achievement-list"><article class="achievement reveal"><span>01</span><div><h3>IEEE Publication</h3><p>Published research paper | &quot;An Integrated Deep Learning Framework for Medical Image Analysis: Synergizing Multitask Learning, Feature Transfer and Deep Supervision.&quot;</p></div><span class="achievement-status">Publication</span></article><article class="achievement reveal"><span>02</span><div><h3>Research Presentation</h3><p>Presented at the Universal Human Value Research Paper Summit 2024, exploring cognitive aspects of human-AI interaction.</p></div><span class="achievement-status">Presentation</span></article><article class="achievement reveal"><span>03</span><div><h3>HackerRank</h3><p>5-Star Gold Badge in C++ and C | hackerrank.com/profile/anushka_somawan1</p></div><span class="achievement-status">Badge</span></article><article class="achievement reveal"><span>04</span><div><h3>Certifications</h3><p>Ongoing Minor in Generative AI<br>Udemy Certification in Flutter &amp; Dart Mobile Development<br>Udemy Certification in AWS Certified Cloud Practitioner</p></div><span class="achievement-status">Certification</span></article></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-layout"><div class="reveal"><p class="eyebrow">07 / Contact</p><h2>Let’s create something useful.</h2><p>I am always ready to connect about learning, collaboration, and web development opportunities.</p></div>
+        <address class="contact-list reveal"><a href="mailto:anushka.somawanshi23@pccoepune.org"><span>Email</span>anushka.somawanshi23@pccoepune.org</a><a href="tel:+918830807578"><span>Phone</span>+91 8830807578</a><a href="https://www.linkedin.com/in/anushka-somawanshi-62a37b2a7" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span>www.linkedin.com/in/anushka-somawanshi-62a37b2a7</a><a href="https://github.com/AnushkaSomawanshi" target="_blank" rel="noopener noreferrer"><span>GitHub</span>AnushkaSomawanshi (Anushka Somawanshi)</a><p><span>Location</span>Pune, Maharashtra</p></address>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container"><p>&copy; <span id="current-year"></span> Anushka Somawanshi. Built for the FSDL.</p><a href="#home">Back to top <span aria-hidden="true">&uarr;</span></a></div></footer>
+  <button class="back-to-top" type="button" aria-label="Back to top">&uarr;</button>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Loading chart.js -->
+  <script src="../../chart.js"></script>
+</head>
+<body>
+
+  <div class="box">
+    <h1>Weekly Weather Dashboard</h1>
+    <p class="desc">Multiple charts showing temperature, rainfall, and wind conditions.</p>
+
+    <div class="dashboard-grid">
+      <div class="chart-box">
+        <h2>Temperature Trend (Line)</h2>
+        <canvas id="tempLineChart"></canvas>
+      </div>
+
+      <div class="chart-box">
+        <h2>Rainfall (Bar)</h2>
+        <canvas id="rainBarChart"></canvas>
+      </div>
+
+      <div class="chart-box full-width">
+        <h2>Wind Direction Setup (Pie)</h2>
+        <div class="pie-container">
+            <canvas id="windPieChart"></canvas>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

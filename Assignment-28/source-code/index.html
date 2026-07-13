@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Performance</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Loading chart.js -->
+  <script src="../../chart.js"></script>
+</head>
+<body>
+
+  <div class="box">
+    <h1>Student Analytics</h1>
+    <p class="desc">A dashboard visualizing multiple aspects of a student's performance.</p>
+
+    <div class="dashboard">
+      <div class="chart-card">
+        <h2>Subject Marks (Bar)</h2>
+        <canvas id="marksChart"></canvas>
+      </div>
+
+      <div class="chart-card">
+        <h2>Yearly Progress (Line)</h2>
+        <canvas id="progressChart"></canvas>
+      </div>
+
+      <div class="chart-card">
+        <h2>Overall Attendance (Doughnut)</h2>
+        <div class="doughnut-box">
+            <canvas id="attendanceChart"></canvas>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

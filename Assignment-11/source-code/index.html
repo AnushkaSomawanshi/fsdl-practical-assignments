@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Shopping Cart</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="box">
+    <h1>Shopping Cart System</h1>
+    <p class="desc">Increase or decrease quantity to see total price updates.</p>
+
+    <div class="cart-item">
+      <span>Laptop - Rs. 50000</span>
+      <div class="controls">
+        <button onclick="updateQty('laptop', -1)">-</button>
+        <span id="qty-laptop">1</span>
+        <button onclick="updateQty('laptop', 1)">+</button>
+      </div>
+    </div>
+
+    <div class="cart-item">
+      <span>Mouse - Rs. 800</span>
+      <div class="controls">
+        <button onclick="updateQty('mouse', -1)">-</button>
+        <span id="qty-mouse">2</span>
+        <button onclick="updateQty('mouse', 1)">+</button>
+      </div>
+    </div>
+
+    <div class="total-box">
+      Total Price: Rs. <span id="totalPrice">0</span>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

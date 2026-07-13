@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Photo Gallery</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="box">
+    <h1>Photo Gallery</h1>
+    <p class="desc">Hover over any photo to see the zoom and overlay effect. Click to open in lightbox view.</p>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-item" style="background: linear-gradient(135deg, #667eea, #764ba2);">
+        <div class="overlay">
+          <div class="overlay-text">Galaxy Dreams</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" style="background: linear-gradient(135deg, #f093fb, #f5576c);">
+        <div class="overlay">
+          <div class="overlay-text">Cherry Blossom</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" style="background: linear-gradient(135deg, #4facfe, #00f2fe);">
+        <div class="overlay">
+          <div class="overlay-text">Ocean Breeze</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" style="background: linear-gradient(135deg, #43e97b, #38f9d7);">
+        <div class="overlay">
+          <div class="overlay-text">Green Forest</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" style="background: linear-gradient(135deg, #fa709a, #fee140);">
+        <div class="overlay">
+          <div class="overlay-text">Golden Sunset</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" style="background: linear-gradient(135deg, #a18cd1, #fbc2eb);">
+        <div class="overlay">
+          <div class="overlay-text">Pastel Dreams</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" style="background: linear-gradient(135deg, #fddb92, #d1fdff);">
+        <div class="overlay">
+          <div class="overlay-text">Sunny Morning</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" style="background: linear-gradient(135deg, #30cfd0, #330867);">
+        <div class="overlay">
+          <div class="overlay-text">City Nights</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+      <div class="lightbox-inner" id="lightboxInner"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

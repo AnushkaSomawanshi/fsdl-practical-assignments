@@ -1,0 +1,14 @@
+/* Q-24: Filterable Image Gallery */
+* { box-sizing: border-box; font-family: Arial, sans-serif; }
+body { background-color: #f2f4f8; padding: 40px; }
+.box { background: #fff; max-width: 800px; margin: auto; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+h1 { color: #1e3a5f; text-align: center; margin-bottom: 20px; }
+.filter-btns { display: flex; justify-content: center; gap: 10px; margin-bottom: 20px; }
+button { padding: 8px 15px; background: #e8f0fe; border: 1px solid #c3d6fb; cursor: pointer; border-radius: 4px; }
+button:hover { background: #dbeafe; }
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 15px; }
+.item { height: 150px; background: #ddd; display: flex; align-items: center; justify-content: center; font-weight: bold; border-radius: 6px; border: 1px solid #ccc;}
+.item.nature { background: #dcfce7; color: #166534; }
+.item.cars { background: #fee2e2; color: #b91c1c; }
+.item.tech { background: #e0e7ff; color: #3730a3; }
+.hide { display: none; }

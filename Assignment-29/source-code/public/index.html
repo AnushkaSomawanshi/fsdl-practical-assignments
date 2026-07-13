@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Records</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="box">
+    <h1>Student Record System</h1>
+    <p class="desc">Stores and retrieves student details using MongoDB.</p>
+
+    <!-- Form to Add Student -->
+    <div class="form-section">
+      <div class="field">
+        <label>Student Name</label>
+        <input type="text" id="name" placeholder="Enter Name" />
+      </div>
+      <div class="field">
+        <label>Roll No</label>
+        <input type="text" id="rollNo" placeholder="Enter Roll No" />
+      </div>
+      <div class="field">
+        <label>Branch</label>
+        <input type="text" id="branch" placeholder="Enter Branch (e.g. CS, IT)" />
+      </div>
+      <button onclick="addStudent()">Add Student</button>
+    </div>
+
+    <!-- Display Records -->
+    <div class="records-section">
+      <h2>All Student Records</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Roll No</th>
+            <th>Branch</th>
+          </tr>
+        </thead>
+        <tbody id="studentList">
+          <!-- Rows injected by script.js via API -->
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

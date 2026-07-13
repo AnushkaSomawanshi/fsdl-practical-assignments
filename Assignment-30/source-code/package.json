@@ -1,0 +1,13 @@
+{
+  "name": "q30-event-registration",
+  "version": "1.0.0",
+  "description": "Event Registration System using MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.0.0"
+  }
+}

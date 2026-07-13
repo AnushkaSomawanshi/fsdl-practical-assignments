@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Event Registration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="box">
+    <h1>Event Registration System</h1>
+    <p class="desc">A simple system to store and retrieve participant records using MongoDB.</p>
+
+    <!-- Form Area -->
+    <div class="form-section">
+      <div class="field">
+        <label>Participant Name</label>
+        <input type="text" id="name" placeholder="John Doe" />
+      </div>
+      <div class="field">
+        <label>Email Address</label>
+        <input type="email" id="email" placeholder="johndoe@email.com" />
+      </div>
+      <div class="field">
+        <label>Select Event</label>
+        <select id="eventName">
+          <option value="">-- Choose an Event --</option>
+          <option value="Hackathon 2026">Hackathon 2026</option>
+          <option value="Web Dev Bootcamp">Web Dev Bootcamp</option>
+          <option value="AI Workshop">AI Workshop</option>
+          <option value="Robotics Seminar">Robotics Seminar</option>
+        </select>
+      </div>
+      <button onclick="registerEvent()">Register</button>
+    </div>
+
+    <!-- Registered List -->
+    <div class="records-section">
+      <h2>Registered Participants</h2>
+      <ul id="participantList" class="participant-list">
+        <!-- Injected via script.js -->
+      </ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

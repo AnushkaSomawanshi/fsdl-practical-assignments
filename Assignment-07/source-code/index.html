@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Responsive Navigation Bar</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="nav-brand">DevSite</div>
+
+    <button class="hamburger" id="hamburger" onclick="toggleMenu()">&#9776;</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+
+      <li class="dropdown" onclick="toggleDropdown()">
+        <a href="#">Services</a>
+        <ul class="dropdown-menu" id="dropdownMenu">
+          <li><a href="#">Web Design</a></li>
+          <li><a href="#">App Development</a></li>
+          <li><a href="#">SEO Optimization</a></li>
+          <li><a href="#">Cloud Hosting</a></li>
+        </ul>
+      </li>
+
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Welcome to DevSite</h1>
+      <p>This is a responsive navigation bar demo with a working dropdown menu.<br>Resize the window to test the mobile version.</p>
+      <a href="#about" class="hero-btn">Learn More</a>
+    </div>
+  </section>
+
+  <section class="content-section" id="about">
+    <div class="section-box">
+      <h2>About Us</h2>
+      <p>We design and build fast, clean web experiences for clients across India.</p>
+    </div>
+  </section>
+
+  <section class="content-section" id="portfolio">
+    <div class="section-box">
+      <h2>Portfolio</h2>
+      <div class="port-grid">
+        <div class="port-card">UI/UX Design</div>
+        <div class="port-card">Mobile App</div>
+        <div class="port-card">Web Platform</div>
+      </div>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

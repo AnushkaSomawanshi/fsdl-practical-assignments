@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Profile Previewer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="box">
+    <h1>Real-Time Profile Previewer</h1>
+    <p class="desc">Fill in the form fields. The profile card on the right updates instantly.</p>
+
+    <div class="layout">
+
+      <div class="section form-section">
+        <h2>Edit Profile</h2>
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="John Doe" oninput="updatePreview()" />
+
+        <label for="role">Role / Title</label>
+        <input type="text" id="role" placeholder="Frontend Developer" oninput="updatePreview()" />
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="john@example.com" oninput="updatePreview()" />
+
+        <label for="location">Location</label>
+        <input type="text" id="location" placeholder="Mumbai, India" oninput="updatePreview()" />
+
+        <label for="bio">Short Bio</label>
+        <textarea id="bio" rows="3" placeholder="Write something brief about yourself..." oninput="updatePreview()"></textarea>
+
+        <label for="avatarColor">Avatar Color</label>
+        <input type="color" id="avatarColor" value="#2563eb" oninput="updatePreview()" />
+      </div>
+
+      <div class="section preview-section">
+        <h2>Live Preview</h2>
+        <div class="profile-card">
+          <div class="avatar" id="previewAvatar">JD</div>
+          <div class="profile-name" id="previewName">John Doe</div>
+          <div class="profile-role" id="previewRole">Frontend Developer</div>
+          <div class="profile-info">
+            <p>Email: <span id="previewEmail">john@example.com</span></p>
+            <p>Location: <span id="previewLocation">Mumbai, India</span></p>
+          </div>
+          <p class="profile-bio" id="previewBio">Write something brief about yourself...</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

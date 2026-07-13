@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Drag and Drop List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="box">
+    <h1>Drag and Drop Task List</h1>
+    <p class="desc">Drag the handle on any task to reorder the list. The order is updated dynamically.</p>
+
+    <ul class="drag-list" id="dragList">
+      <li class="drag-item" draggable="true">
+        <span class="drag-handle">&#8942;</span>
+        <span class="item-text">Design Homepage Layout</span>
+        <span class="priority high">High</span>
+      </li>
+      <li class="drag-item" draggable="true">
+        <span class="drag-handle">&#8942;</span>
+        <span class="item-text">Write API Documentation</span>
+        <span class="priority medium">Medium</span>
+      </li>
+      <li class="drag-item" draggable="true">
+        <span class="drag-handle">&#8942;</span>
+        <span class="item-text">Fix Login Page Bug</span>
+        <span class="priority medium">Medium</span>
+      </li>
+      <li class="drag-item" draggable="true">
+        <span class="drag-handle">&#8942;</span>
+        <span class="item-text">Update README File</span>
+        <span class="priority low">Low</span>
+      </li>
+      <li class="drag-item" draggable="true">
+        <span class="drag-handle">&#8942;</span>
+        <span class="item-text">Deploy to Production</span>
+        <span class="priority high">High</span>
+      </li>
+      <li class="drag-item" draggable="true">
+        <span class="drag-handle">&#8942;</span>
+        <span class="item-text">Send Weekly Report</span>
+        <span class="priority low">Low</span>
+      </li>
+    </ul>
+
+    <p class="hint">Tip: Grab the dotted handle on the left side to drag and reorder tasks.</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
